@@ -14,3 +14,9 @@
 
 ## Media3
 -dontwarn androidx.media3.**
+
+## Rhino optional JVM integrations are unavailable on Android.
+## These APIs are only used by Rhino's optional JSR-223 / Dynalink adapters.
+-dontwarn java.beans.**
+-dontwarn javax.script.**
+-dontwarn jdk.dynalink.**
